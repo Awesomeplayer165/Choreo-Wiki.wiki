@@ -10,7 +10,7 @@ Waypoints define a change in movement that is fed to the trajectory optimizer, d
 
 To add a waypoint, select the type of waypoint from the waypoints toolbar on the top to get started.
 
-<br><br>
+<br><br><br><br><br><br>
 
 ### Pose Waypoints
 

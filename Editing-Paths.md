@@ -1,6 +1,6 @@
 # Paths
 
-Unlike traditional path planners that rely on user-defined splines, Choreo uses trajectory optimization to mathematically draw out the most optimal route through paths. Additionally, Choreo allows fine-grained customization while still maintaining concrete stability. A shift in paradigms from user-defined splines to trajectory optimization allows for more consistency and thus confience what the robot should be doing at any time.
+Unlike traditional path planners that rely on user-defined splines, Choreo uses trajectory optimization to mathematically draw out the most optimal route through paths. Additionally, Choreo allows fine-grained customization while still maintaining concrete stability. This allows for smoother paths and better odometry.
 
 ## Waypoints
 
@@ -35,10 +35,32 @@ Translation Waypoints are the second button on the toolbar and consists of a [Po
 
 ## Constraints
 
-Constraints are limitations that the optimizer needs to respect while generating a path. There are four constraints, including direction, speed, and path characteristics. Constraints can be applied to different areas of a waypoint, including 
+Constraints are limitations that the optimizer needs to respect while generating a path. Different constraints can be applied in different ranges.
+
+### Waypoint Scope
+
+Applies this constraint between at that waypoint specifically 
+
+### Segment Scope
+
+Applies this constraint between segments (inuitive example: think constraining two waypoints as a straight line)
+
+### Waypoint + Segment Scope
+
+Like a segment scope, but including segments (intuitive example: think of zero angular velocity)
+
+| Name                        | Description                                                                                                                                                                                                                                                                                    | Waypoint Scope | Segment Scope |
+|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------|
+| Waypoint Velocity Direction | Constrains the robot's direction of travel.                                                                                                                                                                                                                                                    | Yes            | No            |
+| Waypoint Zero Velocity      | Constrains the robot's velocity.                                                                                                                                                                                                                                                               | Yes            | No            |
+| Max Velocity                | Constrains the max velocity to a specific value throughout multiple waypoints/segments This generally refers to the Maximum Velocity of robot chassis in m/s. A default value can be defined in the [Robot Config](https://github.com/Awesomeplayer165/Choreo-Wiki/wiki/Getting-Started). | Yes            | Yes           |
+| Zero Angular Velocity       | Ensures zero angular velocity through the waypoint and/or segment scope.                                                                                                                                                                                                                       | Yes            | Yes           |
+| Straight Line               | Tells the solver to draw a straight line as the path between two immediate waypoints.                                                                                                                                                                                                          | No             | Yes           |
 
 ## Generating
 
 You can create paths by chaining waypoints together. Check out [Controls & Shortcuts](Controls-&-Shortcuts.md) for advanced controls. Once you have at one pose waypoint and a pose or translation waypoint, then you can generate a path. 
 
 ![Generating Path Gif](media/generating_path.gif)
+
+If there is an error generating a path, it is most likely due to not matching the requirements of the optimizer (like not having enough)

@@ -6,7 +6,7 @@ Unlike traditional path planners that rely on user-defined splines, Choreo uses 
 
 <img width="150" align="right" alt="image" src="media/waypoints.png">
 
-Waypoints define a change in movement that is fed to the trajectory optimizer, defining how the path is created. Instead of each waypoint just consisting of a position and heading, one can optionally customize many more options, or leave them to default values. You need at least two pose waypoints to buildm 
+Waypoints define a change in movement that is fed to the trajectory optimizer, defining how the path is created. Instead of each waypoint just consisting of a position and heading, one can optionally customize many more options, or leave them to default values. You'll need at least two Pose waypoints OR one Pose waypoint anad one Translation waypoint for the solver to build.
 
 To add a waypoint, select the type of waypoint from the waypoints toolbar on the top to get started.
 
@@ -35,7 +35,7 @@ Translation Waypoints are the second button on the toolbar and consists of a [Po
 
 ## Constraints
 
-Constraints are limitations that the optimizer needs to respect while generating a path. Different constraints can be applied in different ranges.
+Constraints are limitations that the optimizer needs to respect while generating a path. Different constraints can be applied in different scopes or ranges.
 
 ### Waypoint Scope
 

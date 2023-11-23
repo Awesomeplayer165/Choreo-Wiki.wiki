@@ -6,8 +6,8 @@ Competition.
 # Getting Started
 
 # Choreo GUI
-- [Editing Paths](https://github.com/Awesomeplayer165/Choreo-Wiki/wiki/Editing-Paths)
-- [Controls & Shortcuts](https://github.com/Awesomeplayer165/Choreo-Wiki/wiki/Controls-&-Shortcuts)
+- [[Editing Paths]]
+- [[Controls & Shortcuts]]
 
 # ChoreoLib
 - Installing

@@ -10,7 +10,7 @@
 | Left Arrow                     | Highlights previous waypoint                                                                |
 | Right Arrow                    | Highlights next waypoint                                                                    |
 | G, Ctrl/⌘ + G                  | Generates current path                                                                      |
-| F                              | Add selected waypoint from toolbar at last waypoint location. Defaults to coordinate (5, 5) |
+| F                              | Add selected waypoint from navbar at last waypoint location. Defaults to coordinate (5, 5)  |
 | 1 through 9                    | Selects waypoint type in navbar (2 selects 2nd waypoint type, Translation Waypoint)         |
 
 ## Waypoint Rotation
@@ -19,7 +19,7 @@
 
 | Shortcut                       | Description                                                                                 |
 |--------------------------------|---------------------------------------------------------------------------------------------|
-| E                              | Rotates selected waypoint by -π/16 (clockwise)                                               |
+| E                              | Rotates selected waypoint by -π/16 (clockwise)                                              |
 | Q                              | Rotates selected waypoint by π/16 (counterclockwise)                                        |
 
 

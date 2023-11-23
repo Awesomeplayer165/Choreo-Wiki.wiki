@@ -4,9 +4,9 @@ Unlike traditional path planners that rely on user-defined splines, Choreo uses 
 
 Waypoints are an ordered position that you'd like to hit on your path. There are multiple types of waypoints based on what you'd like to constrain in your path.
 
-To add a waypoint, select the type of waypoint from the waypoints toolbar on the top to get started, then click on the field where you want it. Your waypoints will show up on the sidebar. A yellow dot represents the currently selected waypoint, green for the starting waypoint, and red for the ending waypoint.
+To add a waypoint, select the type of waypoint from the waypoints navbar on the top to get started, then click on the field where you want it. Your waypoints will show up on the sidebar. A yellow dot represents the currently selected waypoint, green for the starting waypoint, and red for the ending waypoint.
 
-<img alt="image" src="media/waypoints+toolbar.png">
+<img alt="image" src="media/waypoints+navbar.png">
 
 ### Pose Waypoints
 
@@ -14,7 +14,7 @@ To add a waypoint, select the type of waypoint from the waypoints toolbar on the
 
 <br>
 
-Pose Waypoints are the first button on the waypoints toolbar and consist of a translation and a rotation. Drag the little yellow circle (outlined in black) to change the heading.
+Pose Waypoints are the first button on the waypoints navbar and consist of a translation and a rotation. Drag the little yellow circle (outlined in black) to change the heading.
 - **X and Y**: position in meters from the bottom left (origin)
 - **θ**: Angular offset in radians -pi to pi, 0 to right
 
@@ -24,7 +24,7 @@ Pose Waypoints are the first button on the waypoints toolbar and consist of a tr
 
 <img width="600" align="right" alt="image" src="media/translation_waypoint.png">
 
-Translation Waypoints are the first button on the waypoints toolbar and consist of a translation but not a rotation. The UI still includes the yellow circle, but isn only stored to be able to convert later into a Pose Waypoint.
+Translation Waypoints are the first button on the waypoints navbar and consist of a translation but not a rotation. The UI still includes the yellow circle, but isn only stored to be able to convert later into a Pose Waypoint.
 - **X and Y**: position in meters from the bottom left (origin)
 
 <br><br><br><br><br><br><br><br>

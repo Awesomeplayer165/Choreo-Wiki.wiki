@@ -10,7 +10,8 @@
 | Ctrl/⌘ + Shift + Z, Ctrl/⌘ + Y | Redo                                                                                        |
 | Ctrl/⌘ + N                     | Creates a new File                                                                          |
 | Left Arrow                     | Highlights previous waypoint                                                                |
-| G, Ctrl/⌘ + G                  | Generates current path. Equivalent of pressing the FAB on the bottom right                  |
+| Right Arrow                    | Highlights next waypoint                                                                    |
+| G, Ctrl/⌘ + G                  | Generates current path                                                                      |
 | F                              | Add selected waypoint from toolbar at last waypoint location. Defaults to coordinate (5, 5) |
 | 1 through 9                    | Selects waypoint type in navbar (2 selects 2nd waypoint type, Translation Waypoint)         |
 

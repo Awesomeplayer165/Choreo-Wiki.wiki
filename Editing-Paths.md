@@ -50,13 +50,13 @@ Like a segment scope, but including segments (intuitive example: think of zero a
 |-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------|
 | Waypoint Velocity Direction | Constrains the robot's direction of travel at a waypoint.                                                                                                                                                                                                                                                    | Yes            | No            |
 | Waypoint Zero Velocity      | Stop at a certain point                                                                                                                                                                                                                                                               | Yes            | No            |
-| Max Velocity                | Constrains the max velocity to a specific value throughout multiple waypoints/segments This generally refers to the Maximum Velocity of robot chassis in m/s. A default value can be defined in the [Robot Config](https://github.com/Awesomeplayer165/Choreo-Wiki/wiki/Getting-Started). | Yes            | Yes           |
+| Max Velocity                | Constrains the max velocity to a specific value throughout multiple waypoints/segments This generally refers to the Maximum Velocity of robot chassis in m/s. A default value can be defined in Robot Config ([[Getting Started]]) | Yes            | Yes           |
 | Zero Angular Velocity       | Ensures zero angular velocity through the waypoint and/or segment scope.                                                                                                                                                                                                                       | Yes            | Yes           |
 | Straight Line               | Tells the solver to draw a straight line as the path between two immediate waypoints.                                                                                                                                                                                                          | No             | Yes           |
 
 ## Generating
 
-You can create paths by chaining waypoints together. Check out [Controls & Shortcuts](Controls-&-Shortcuts.md) for advanced controls. Once you have at least two waypoints, then you can generate a path.
+You can create paths by chaining waypoints together. Check out [[Controls & Shortcuts]] for advanced controls. Once you have at least two waypoints, then you can generate a path.
 
 ![Generating Path Gif](media/generating_path.gif)
 

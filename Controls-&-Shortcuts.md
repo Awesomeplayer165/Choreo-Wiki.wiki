@@ -1,5 +1,3 @@
-# Controls & Shortcuts
-
 ## UI
 
 | Shortcut                       | Description                                                                                 |

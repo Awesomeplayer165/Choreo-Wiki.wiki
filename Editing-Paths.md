@@ -24,7 +24,7 @@ Pose Waypoints are the first button on the waypoints navbar and consist of a tra
 
 <img width="600" align="right" alt="image" src="media/translation_waypoint.png">
 
-Translation Waypoints are the first button on the waypoints navbar and consist of a translation but not a rotation. The UI still includes the yellow circle, but isn only stored to be able to convert later into a Pose Waypoint.
+Translation Waypoints are the first button on the waypoints navbar and consist of a translation but not a rotation. The UI still includes the yellow circle, but isn only stored to be able to convert later into a Pose Waypoint. However, rotation is still used as part of the initial guess.
 - **X and Y**: position in meters from the bottom left (origin)
 
 <br><br><br><br><br><br><br><br>

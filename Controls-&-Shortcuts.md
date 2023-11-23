@@ -35,3 +35,5 @@
 | S                              | Translates selected waypoint by 0.1m down                                                   |
 | A                              | Translates selected waypoint by 0.1m left                                                   |
 | D                              | Translates Selected waypoint by 0.1m right                                                  |
+
+> NOTE: For all shortcuts with Ctrl/⌘ on macOS, pressing Ctrl is the same command as pressing ⌘

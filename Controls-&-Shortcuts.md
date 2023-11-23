@@ -3,6 +3,8 @@
 | Shortcut                       | Description                                                                                 |
 |--------------------------------|---------------------------------------------------------------------------------------------|
 | Left Mouse Click               | Add selected waypoint from navbar at click position                                         |
+| Left Mouse Click + Drag        | Panning around the map                                                                      |
+| Scroll Wheel, Trackpad gesture | Zoom in or out of the map                                                                   |
 | Delete/Backspace               | Delete highlighted waypoint                                                                 |
 | Ctrl/⌘ + Z                     | Undo                                                                                        |
 | Ctrl/⌘ + Shift + Z, Ctrl/⌘ + Y | Redo                                                                                        |

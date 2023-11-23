@@ -14,7 +14,7 @@ To add a waypoint, select the type of waypoint from the waypoints navbar on the 
 
 <br>
 
-Pose Waypoints are the first button on the waypoints navbar and consist of a translation and a rotation. Drag the little yellow circle (outlined in black) to change the heading.
+Pose Waypoint is the first button on the waypoints navbar and consists of a translation and a rotation. Drag the little yellow circle (outlined in black) to change the heading.
 - **X and Y**: position in meters from the bottom left (origin)
 - **θ**: Angular offset in radians -pi to pi, 0 to right
 
@@ -24,10 +24,16 @@ Pose Waypoints are the first button on the waypoints navbar and consist of a tra
 
 <img width="600" align="right" alt="image" src="media/translation_waypoint.png">
 
-Translation Waypoints are the first button on the waypoints navbar and consist of a translation but not a rotation. The UI still includes the yellow circle, but isn only stored to be able to convert later into a Pose Waypoint. However, rotation is still used as part of the initial guess.
+Translation Waypoint is the second button on the waypoints navbar and consists of a translation but not a rotation. The UI still includes the yellow circle, but isn't only stored to be able to convert later into a Pose Waypoint. However, rotation is still used as part of the initial guess.
 - **X and Y**: position in meters from the bottom left (origin)
 
 <br><br><br><br><br><br><br><br>
+
+### Empty Waypoint
+
+<img width="600" align="right" alt="image" src="media/empty_waypoint.png">
+
+## Initial Guess Point
 
 ## Constraints
 
@@ -39,11 +45,9 @@ Applies this constraint between at that specific waypoint.
 
 ### Segment Scope
 
-Applies this constraint between waypoints (inuitive example: think constraining your trajectory as a straight line betweeen two waypoints)
+Applies this constraint between waypoints (intuitive example: think constraining your trajectory as a straight line between two waypoints)
 
 ### Waypoint + Segment Scope
-(some constraints allow being a waypoint and segment scope.)
-
 Like a segment scope, but including segments (intuitive example: think of zero angular velocity)
 
 | Name                        | Description                                                                                                                                                                                                                                                                                    | Waypoint Scope | Segment Scope |
@@ -56,8 +60,8 @@ Like a segment scope, but including segments (intuitive example: think of zero a
 
 ## Generating
 
-You can create paths by chaining waypoints together. Check out [[Controls & Shortcuts]] for advanced controls. Once you have at least two waypoints, then you can generate a path.
+You can create paths by chaining waypoints together. Check out [[Controls & Shortcuts]] for advanced controls. Once you have at least two waypoints, then you can generate a path. You can cancel the path generation by clicking the red X once it has started.
+
+If there is an error generating a path, check to make sure your waypoints can physically work.
 
 ![Generating Path Gif](media/generating_path.gif)
-
-If there is an error generating a path, check to make sure your waypoints can physicallly work.

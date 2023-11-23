@@ -4,13 +4,11 @@ Unlike traditional path planners that rely on user-defined splines, Choreo uses 
 
 ## Waypoints
 
-<img width="150" align="right" alt="image" src="media/waypoints.png">
+Waypoints are an ordered position that you'd like to hit on your path. There are multiple types of waypoints based on what you'd like to constrain in your path.
 
-Waypoints define a change in movement that is fed to the trajectory optimizer, defining how the path is created. Instead of each waypoint just consisting of a position and heading, one can optionally customize many more options, or leave them to default values. You'll need at least two Pose waypoints OR one Pose waypoint anad one Translation waypoint for the solver to build.
+To add a waypoint, select the type of waypoint from the waypoints toolbar on the top to get started, then click on the field where you want it. Your waypoints will show up on the sidebar. A yellow dot represents the currently selected waypoint, green for the starting waypoint, and red for the ending waypoint.
 
-To add a waypoint, select the type of waypoint from the waypoints toolbar on the top to get started.
-
-<br><br><br><br><br><br>
+<img alt="image" src="media/waypoints+toolbar.png">
 
 ### Pose Waypoints
 
@@ -18,10 +16,9 @@ To add a waypoint, select the type of waypoint from the waypoints toolbar on the
 
 <br>
 
-Pose Waypoints are the first button on the waypoints toolbar and consist of a heading but with an added heading or pose. This is a shortcut for creating a standard waypoint with a heading; one without a heading is a [Translation Waypoint](#translation-waypoints). This tells the optimizer that the robot must hit this position and rotation.
-
+Pose Waypoints are the first button on the waypoints toolbar and consist of a translation and a rotation. Drag the little yellow circle (outlined in black) to change the heading.
 - **X and Y**: position in meters from the bottom left (origin)
-- **θ**: Angular offset in radians 
+- **θ**: Angular offset in radians -pi to pi, 0 to right
 
 <br><br><br><br><br><br><br><br>
 
@@ -29,7 +26,8 @@ Pose Waypoints are the first button on the waypoints toolbar and consist of a he
 
 <img width="600" align="right" alt="image" src="media/translation_waypoint.png">
 
-Translation Waypoints are the second button on the toolbar and consists of a [Pose Waypoint](#pose-waypoints) but wihtout the added heading or pose. These share the same attributes that Pose Waypoints do. This tells the optimizer that the robot must hit this position at least once.
+Translation Waypoints are the first button on the waypoints toolbar and consist of a translation but not a rotation. The UI still includes the yellow circle, but isn only stored to be able to convert later into a Pose Waypoint.
+- **X and Y**: position in meters from the bottom left (origin)
 
 <br><br><br><br><br><br><br><br>
 
@@ -39,28 +37,29 @@ Constraints are limitations that the optimizer needs to respect while generating
 
 ### Waypoint Scope
 
-Applies this constraint between at that waypoint specifically 
+Applies this constraint between at that specific waypoint.
 
 ### Segment Scope
 
-Applies this constraint between segments (inuitive example: think constraining two waypoints as a straight line)
+Applies this constraint between waypoints (inuitive example: think constraining your trajectory as a straight line betweeen two waypoints)
 
 ### Waypoint + Segment Scope
+(some constraints allow being a waypoint and segment scope.)
 
 Like a segment scope, but including segments (intuitive example: think of zero angular velocity)
 
 | Name                        | Description                                                                                                                                                                                                                                                                                    | Waypoint Scope | Segment Scope |
 |-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|---------------|
-| Waypoint Velocity Direction | Constrains the robot's direction of travel.                                                                                                                                                                                                                                                    | Yes            | No            |
-| Waypoint Zero Velocity      | Constrains the robot's velocity.                                                                                                                                                                                                                                                               | Yes            | No            |
+| Waypoint Velocity Direction | Constrains the robot's direction of travel at a waypoint.                                                                                                                                                                                                                                                    | Yes            | No            |
+| Waypoint Zero Velocity      | Stop at a certain point                                                                                                                                                                                                                                                               | Yes            | No            |
 | Max Velocity                | Constrains the max velocity to a specific value throughout multiple waypoints/segments This generally refers to the Maximum Velocity of robot chassis in m/s. A default value can be defined in the [Robot Config](https://github.com/Awesomeplayer165/Choreo-Wiki/wiki/Getting-Started). | Yes            | Yes           |
 | Zero Angular Velocity       | Ensures zero angular velocity through the waypoint and/or segment scope.                                                                                                                                                                                                                       | Yes            | Yes           |
 | Straight Line               | Tells the solver to draw a straight line as the path between two immediate waypoints.                                                                                                                                                                                                          | No             | Yes           |
 
 ## Generating
 
-You can create paths by chaining waypoints together. Check out [Controls & Shortcuts](Controls-&-Shortcuts.md) for advanced controls. Once you have at one pose waypoint and a pose or translation waypoint, then you can generate a path. 
+You can create paths by chaining waypoints together. Check out [Controls & Shortcuts](Controls-&-Shortcuts.md) for advanced controls. Once you have at least two waypoints, then you can generate a path.
 
 ![Generating Path Gif](media/generating_path.gif)
 
-If there is an error generating a path, it is most likely due to not matching the requirements of the optimizer (like not having enough)
+If there is an error generating a path, check to make sure your waypoints can physicallly work.

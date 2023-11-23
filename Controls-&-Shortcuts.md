@@ -13,7 +13,7 @@
 
 ## Waypoint Rotation
 
-> NOTE: Holding Shift changes change in rotation to π/4
+> NOTE: Holding Shift changes rotation to π/4. For example, Shift + E rotates selected waypoint by -π/4 (clockwise)
 
 | Shortcut           | Description                                          |
 |--------------------|------------------------------------------------------|
@@ -22,7 +22,7 @@
 
 ## Waypoint Translation
 
-> NOTE: Holding Shift changes change in translation to 0.5m
+> NOTE: Holding Shift changes translation to 0.5m
 
 | Shortcut           | Description                                          |
 |--------------------|------------------------------------------------------|

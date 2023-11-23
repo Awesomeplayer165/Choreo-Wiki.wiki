@@ -20,7 +20,7 @@
 
 | Shortcut                       | Description                                                                                 |
 |--------------------------------|---------------------------------------------------------------------------------------------|
-| E                              | Rotates selected waypoint by -π/4 (clockwise)                                               |
+| E                              | Rotates selected waypoint by -π/16 (clockwise)                                               |
 | Q                              | Rotates selected waypoint by π/16 (counterclockwise)                                        |
 
 
